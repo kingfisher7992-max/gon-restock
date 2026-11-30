@@ -55,7 +55,7 @@ def main():
     for url in urls:
         status, detail = check(url)
         print(f"[{status}] {url} ({detail})")
-        summary.append(f"[{status}] {url}")
+        summary.append(f"[{status}] {detail} {url}")
         if status == "in_stock":
             send(f"재입고 감지!\n{url}")
 
